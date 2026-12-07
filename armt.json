@@ -1,0 +1,6 @@
+{
+  "name": "Armand Test Token",
+  "symbol": "ARMT",
+  "description": "Personal learning token on Solana devnet. No value, not for sale.",
+  "image": "https://raw.githubusercontent.com/adhiramamarthias-collab/armt-token/main/armt-logo.png"
+}
