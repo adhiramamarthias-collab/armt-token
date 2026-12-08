@@ -1,0 +1,6 @@
+{
+  "name": "Test Rupiah",
+  "symbol": "tIDR",
+  "description": "Learning experiment: a pretend rupiah stablecoin (1 tIDR = Rp 1, not real money) used to test DvP settlement of SEF fund units.",
+  "image": "https://raw.githubusercontent.com/adhiramamarthias-collab/armt-token/main/tidr-logo.png"
+}
