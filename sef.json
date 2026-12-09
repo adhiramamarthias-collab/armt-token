@@ -2,5 +2,5 @@
   "name": "Testing SEF",
   "symbol": "tSEF",
   "description": "Learning experiment: a token whose NAV per unit (IDR) is posted on-chain by the issuer. Not an investment product.",
-  "image": "https://raw.githubusercontent.com/adhiramamarthias-collab/armt-token/main/sef-logo.png"
+  "image": "https://raw.githubusercontent.com/adhiramamarthias-collab/armt-token/main/tsef-logo.png"
 }
