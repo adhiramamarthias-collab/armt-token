@@ -1,0 +1,6 @@
+{
+  "name": "Sustainable Equity Fund",
+  "symbol": "SEF",
+  "description": "Learning experiment: tracks the daily NAV per unit of a reksa dana saham (simulated). 1 token = 1 unit. Not an investment product.",
+  "image": "https://raw.githubusercontent.com/adhiramamarthias-collab/armt-token/main/sef-logo-v2.png"
+}
