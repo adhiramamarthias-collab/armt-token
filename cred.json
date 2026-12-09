@@ -1,0 +1,6 @@
+{
+  "name": "Credit Token Test",
+  "symbol": "CRED",
+  "description": "Learning experiment: a permissioned prepaid-credit token (whitelisted wallets only) used to test wholesale, resale and a marketplace settled in tIDR. Not an investment product.",
+  "image": "https://raw.githubusercontent.com/adhiramamarthias-collab/armt-token/main/cred-logo.png"
+}
