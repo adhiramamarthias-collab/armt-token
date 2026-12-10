@@ -1,0 +1,6 @@
+{
+  "name": "Equity Fund",
+  "symbol": "EQY",
+  "description": "Learning experiment: tracks the daily NAV per unit of a reksa dana saham (simulated). 1 token = 1 unit. Not an investment product.",
+  "image": "https://raw.githubusercontent.com/adhiramamarthias-collab/armt-token/main/eqy-logo.png"
+}
